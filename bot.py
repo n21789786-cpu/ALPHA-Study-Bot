@@ -195,4 +195,4 @@ def handle_message(message):
 
         connection.close()
 
-        state[user_id] = {"choose
+     state[user_id] = "choose_subject"
