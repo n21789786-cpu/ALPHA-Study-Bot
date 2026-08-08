@@ -194,5 +194,5 @@ def handle_message(message):
         ).fetchall()
 
         connection.close()
-
-     state[user_id] = "choose_subject"
+        
+        state[user_id] = "choose_subject"
